@@ -38,4 +38,4 @@ Most projects here ship with tests, an evaluation set or a CI gate, so the resul
 
 ## Tools
 
-Python · Terraform · Azure · GitHub Actions · Claude API · LangGraph · FastAPI · PostgreSQL · Redis
+Python · TypeScript · Terraform · Azure · GitHub Actions · Claude API · LangGraph · FastAPI · React · PostgreSQL · Redis
