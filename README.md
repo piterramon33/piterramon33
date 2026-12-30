@@ -31,6 +31,7 @@ Most projects here ship with tests, an evaluation set or a CI gate, so the resul
 
 **For small businesses** (in Spanish)
 
+- [romaneo-erp](https://github.com/piterramon33/romaneo-erp): ERP for a meat processing plant, with till, stock by lot, traceability, cold rooms and HACCP. [Live demo](https://romaneo.pedromramon.com), 30 tests in CI.
 - [invoice-guardrails](https://github.com/piterramon33/invoice-guardrails): Claude reads Argentine invoices and plain code checks every number.
 - [distribuidora-mcp](https://github.com/piterramon33/distribuidora-mcp): MCP server for a fictional food distributor.
 - [reorder-planner](https://github.com/piterramon33/reorder-planner): per-product demand forecasts and reorder quantities for a distributor.
